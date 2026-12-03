@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Инь-Ян — клининг в стиле восточной сказки | Санкт-Петербург</title>
+  <meta name="description" content="Премиальный клининг квартир и домов в Санкт-Петербурге. Чистота, достойная дворца: генеральная уборка, уборка после ремонта, химчистка мебели. От 180 Золотых/м².">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Prata&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%2314102b'/%3E%3Cpath d='M50 18l6 20 20 6-20 6-6 20-6-20-20-6 20-6z' fill='%23d4a84b'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header" id="top">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="Инь-Ян — на главную">
+        <span class="brand__mark" aria-hidden="true">ИЯ</span>
+        <span class="brand__text">
+          <strong>Инь-Ян</strong>
+          <small>клининг · Санкт-Петербург</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#calculator">Калькулятор</a>
+        <a href="#works">Работы</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="header__phone" href="tel:+79821317578">+7 (982) 131-75-78</a>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Переключить тему" title="День/Ночь во дворце">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <a class="btn btn--gold btn--sm" href="#contacts">Вызвать Джина</a>
+        <button class="burger" id="menuToggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="hero__sky" aria-hidden="true">
+        <span class="star star--1"></span>
+        <span class="star star--2"></span>
+        <span class="star star--3"></span>
+        <span class="star star--4"></span>
+        <svg class="crescent" viewBox="0 0 100 100">
+          <defs>
+            <linearGradient id="moonGold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#f3d99b"/>
+              <stop offset="1" stop-color="#b8862f"/>
+            </linearGradient>
+            <mask id="moonMask">
+              <rect width="100" height="100" fill="#fff"/>
+              <circle cx="62" cy="40" r="36" fill="#000"/>
+            </mask>
+          </defs>
+          <circle cx="46" cy="50" r="38" fill="url(#moonGold)" mask="url(#moonMask)"/>
+        </svg>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="kicker kicker--light"><span aria-hidden="true">✦</span> Премиальный клининг · Санкт-Петербург</p>
+          <h1>Чистота,<br>достойная <em>дворца</em></h1>
+          <p class="hero__lead">
+            Уборка квартир и домов, как в сказке о восточной принцессе:
+            приезжаем, творим магию чистоты и исчезаем. От <strong>180 Золотых/м²</strong>.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--gold" href="#calculator">Узнать цену за 30 секунд</a>
+            <a class="btn btn--ghost" href="tel:+79821317578">Вызвать Джина</a>
+          </div>
+          <ul class="hero__trust">
+            <li>Страховка имущества</li>
+            <li>Оплата после уборки</li>
+            <li>Выезд в день заказа</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__halo" aria-hidden="true"></div>
+          <figure class="arch-frame">
+            <img src="assets/img/jasmine-stairs.jpg" alt="Принцесса Жасмин в золотом зале дворца" width="987" height="1314">
+            <figcaption class="arch-frame__caption">Хозяйка дворца чистоты</figcaption>
+          </figure>
+          <div class="float-card float-card--rating">
+            <span class="float-card__value">4.7</span>
+            <span class="float-card__text">★ Яндекс<br>13 отзывов</span>
+          </div>
+          <div class="float-card float-card--exp">
+            <span class="float-card__value">9+</span>
+            <span class="float-card__text">лет создаём<br>чистоту</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Преимущества ===== -->
+    <section class="benefits">
+      <div class="container">
+        <ul class="benefits__grid">
+          <li class="benefit">
+            <svg class="benefit__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M12 3l7 2.8v5.4c0 4.4-2.9 7.4-7 8.8-4.1-1.4-7-4.4-7-8.8V5.8L12 3z"/>
+              <path d="M9 12l2 2 4-4"/>
+            </svg>
+            <div><strong>Проверенный штат</strong><span>10+ клинеров в команде</span></div>
+          </li>
+          <li class="benefit">
+            <svg class="benefit__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M12 3l1.7 4.6L18 9.3l-4.3 1.7L12 15.6l-1.7-4.6L6 9.3l4.3-1.7L12 3z"/>
+              <path d="M18.5 15l.9 2.3 2.3.9-2.3.9-.9 2.3-.9-2.3-2.3-.9 2.3-.9.9-2.3z"/>
+            </svg>
+            <div><strong>Страхование имущества</strong><span>Отвечаем за результат</span></div>
+          </li>
+          <li class="benefit">
+            <svg class="benefit__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M12 3.5s6 6.1 6 9.8a6 6 0 0 1-12 0c0-3.7 6-9.8 6-9.8z"/>
+              <path d="M9.5 13.5a2.5 2.5 0 0 0 2.5 2.5"/>
+            </svg>
+            <div><strong>Своя химия</strong><span>Профессиональное оборудование</span></div>
+          </li>
+          <li class="benefit">
+            <svg class="benefit__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M6 3h8l4 4v14H6z"/>
+              <path d="M14 3v4h4"/>
+              <path d="M9 13l2 2 4-4"/>
+            </svg>
+            <div><strong>Лицензия</strong><span>№ Л064-00111 РОСПОТРЕБНАДЗОР</span></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Калькулятор ===== -->
+    <section class="section section--sand" id="calculator">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker"><span aria-hidden="true">✦</span> Волшебная лампа цен</p>
+          <h2>Узнайте стоимость <em>за 2 минуты</em></h2>
+          <p>Подвиньте ползунок, чтобы выбрать площадь, и подберите подходящий тариф. Итоговую цену зафиксирует менеджер.</p>
+        </header>
+
+        <div class="calc reveal">
+          <div class="calc__controls">
+            <div class="calc__area-row">
+              <label for="area">Площадь помещения</label>
+              <output id="areaOut" for="area">60 м²</output>
+            </div>
+            <input class="range" type="range" id="area" min="30" max="200" step="5" value="60" aria-describedby="areaHint">
+            <div class="calc__scale" id="areaHint"><span>30 м²</span><span>200 м²</span></div>
+
+            <fieldset class="tariffs">
+              <legend>Тип уборки</legend>
+              <label class="tariff">
+                <input type="radio" name="tariff" value="180" checked>
+                <span class="tariff__body"><strong>Базовая</strong><small>180 Золотых/м²</small></span>
+              </label>
+              <label class="tariff">
+                <input type="radio" name="tariff" value="240">
+                <span class="tariff__body"><strong>Стандарт</strong><small>240 Золотых/м²</small></span>
+              </label>
+              <label class="tariff">
+                <input type="radio" name="tariff" value="320">
+                <span class="tariff__body"><strong>Царская</strong><small>320 Золотых/м²</small></span>
+              </label>
+            </fieldset>
+          </div>
+
+          <aside class="calc__summary">
+            <p class="calc__label">Итого</p>
+            <p class="calc__price"><span id="total">10 800</span> <small>Золотых</small></p>
+            <p class="calc__note">Точную стоимость менеджер зафиксирует после уточнения деталей.</p>
+            <a class="btn btn--gold btn--block" href="#contacts">Зафиксировать цену</a>
+            <p class="calc__gift"><span aria-hidden="true">🎁</span> Скидка 10% на первый заказ</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== До / после ===== -->
+    <section class="section section--night" id="works">
+      <div class="container">
+        <header class="section-head section-head--light reveal">
+          <p class="kicker kicker--light"><span aria-hidden="true">✦</span> Наши работы</p>
+          <h2>Магия <em>преображения</em></h2>
+          <p>Потяните ползунок — и посмотрите, как меняется пространство.</p>
+        </header>
+
+        <div class="compare reveal" id="compare" style="--pos: 50%">
+          <img class="compare__img" src="assets/img/ba-after.jpg" alt="Дворец после уборки — чистый и сияющий" width="1600" height="900">
+          <div class="compare__before">
+            <img class="compare__img" src="assets/img/ba-before.jpg" alt="Дворец до уборки — пыль и грязь" width="1600" height="900">
+          </div>
+          <span class="compare__label compare__label--before">До</span>
+          <span class="compare__label compare__label--after">После</span>
+          <div class="compare__handle" aria-hidden="true"><span></span></div>
+          <input class="compare__range" type="range" id="compareRange" min="0" max="100" value="50" aria-label="Сравнить фото до и после уборки">
+        </div>
+        <p class="compare__caption">Уборка после ремонта · удаление строительной пыли и следов краски</p>
+      </div>
+    </section>
+
+    <!-- ===== Услуги ===== -->
+    <section class="section" id="services">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker"><span aria-hidden="true">✦</span> Наши услуги</p>
+          <h2>Дворцовый порядок <em>на любой случай</em></h2>
+          <p>Полный спектр услуг, который сделает чистоту вашим постоянным спутником.</p>
+        </header>
+
+        <div class="services">
+          <a class="service reveal" href="https://inyan-cleaning.ru/uslugi/generalnaya/">
+            <div class="service__media service__media--char">
+              <img src="assets/img/chars/djin.jpg" alt="Джин" loading="lazy">
+            </div>
+            <div class="service__body">
+              <h3>Генеральная уборка</h3>
+              <p>Глубокая уборка всех поверхностей, включая труднодоступные места и технику.</p>
+              <span class="service__link">Подробнее →</span>
+            </div>
+          </a>
+
+          <a class="service reveal" href="https://inyan-cleaning.ru/uslugi/posle-remonta/">
+            <div class="service__media service__media--char">
+              <img src="assets/img/chars/sultan.png" alt="Султан" loading="lazy">
+            </div>
+            <div class="service__body">
+              <h3>Уборка после ремонта</h3>
+              <p>Удаление строительной пыли, следов краски и клея. Идеальная чистота.</p>
+              <span class="service__link">Подробнее →</span>
+            </div>
+          </a>
+
+          <a class="service reveal" href="https://inyan-cleaning.ru/uslugi/himchistka/">
+            <div class="service__media service__media--char">
+              <img src="assets/img/chars/kover.jpg" alt="Волшебный ковёр" loading="lazy">
+            </div>
+            <div class="service__body">
+              <h3>Химчистка мебели</h3>
+              <p>Глубокая чистка мягкой мебели. Удаление пятен, пыли и неприятных запахов.</p>
+              <span class="service__link">Подробнее →</span>
+            </div>
+          </a>
+
+          <a class="service reveal" href="https://inyan-cleaning.ru/uslugi/podderzhka/">
+            <div class="service__media service__media--char">
+              <img src="assets/img/chars/obezyana.jpg" alt="Обезьянка" loading="lazy">
+            </div>
+            <div class="service__body">
+              <h3>Поддерживающая уборка</h3>
+              <p>Регулярный порядок: влажная уборка, вынос мусора и протирка пыли.</p>
+              <span class="service__link">Подробнее →</span>
+            </div>
+          </a>
+
+          <a class="service reveal" href="https://inyan-cleaning.ru/uslugi/ofisy/">
+            <div class="service__media service__media--char">
+              <img src="assets/img/chars/ohranik.webp" alt="Стражник" loading="lazy">
+            </div>
+            <div class="service__body">
+              <h3>Уборка офисов</h3>
+              <p>Профессиональный клининг офисов и коммерческих помещений в удобное время.</p>
+              <span class="service__link">Подробнее →</span>
+            </div>
+          </a>
+
+          <a class="service reveal" href="https://inyan-cleaning.ru/uslugi/okna/">
+            <div class="service__media service__media--char">
+              <img src="assets/img/chars/popugai.jpg" alt="Попугай" loading="lazy">
+            </div>
+            <div class="service__body">
+              <h3>Мытьё окон и балконов</h3>
+              <p>Профессиональное мытьё стёкол и рам без разводов. Вернём панорамный вид.</p>
+              <span class="service__link">Подробнее →</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="services__cta reveal">
+          <a class="btn btn--dark" href="https://inyan-cleaning.ru/price.php">Все услуги и прайс-лист</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Тарифы ===== -->
+    <section class="section section--sand" id="tariffs">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker"><span aria-hidden="true">✦</span> Волшебные пакеты</p>
+          <h2>Выберите свой <em>пакет чистоты</em></h2>
+          <p>Три пакета — от лёгкого прикосновения джина до полной королевской чистоты.</p>
+        </header>
+
+        <div class="plans">
+          <article class="plan reveal">
+            <h3>Базовая</h3>
+            <p class="plan__price">180 <small>Золотых/м²</small></p>
+            <ul>
+              <li>Влажная уборка полов</li>
+              <li>Протирка пыли</li>
+              <li>Вынос мусора</li>
+              <li>Уборка санузла</li>
+            </ul>
+            <a class="btn btn--dark btn--block" href="#contacts">Выбрать</a>
+          </article>
+
+          <article class="plan plan--featured reveal">
+            <span class="plan__badge">Хит дворца</span>
+            <h3>Стандарт</h3>
+            <p class="plan__price">240 <small>Золотых/м²</small></p>
+            <ul>
+              <li>Всё из «Базовой»</li>
+              <li>Кухня и санузел</li>
+              <li>Уборка пылесосом</li>
+              <li>Страховка имущества</li>
+            </ul>
+            <a class="btn btn--gold btn--block" href="#contacts">Выбрать</a>
+          </article>
+
+          <article class="plan reveal">
+            <h3>Царская</h3>
+            <p class="plan__price">320 <small>Золотых/м²</small></p>
+            <ul>
+              <li>Всё из «Стандарта»</li>
+              <li>Мытьё окон</li>
+              <li>Внутри шкафов и холодильника</li>
+              <li>Химчистка мебели</li>
+            </ul>
+            <a class="btn btn--dark btn--block" href="#contacts">Выбрать</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Как мы делаем магию ===== -->
+    <section class="section section--plum">
+      <div class="container">
+        <header class="section-head section-head--light reveal">
+          <p class="kicker kicker--light"><span aria-hidden="true">✦</span> Прозрачный процесс</p>
+          <h2>Как мы <em>делаем магию</em></h2>
+        </header>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">1</span>
+            <h3>Заявка</h3>
+            <p>Оставляете заявку, мы уточняем детали и фиксируем цену.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">2</span>
+            <h3>Приезд</h3>
+            <p>Клинеры приезжают точно в срок со всей химией и техникой.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">3</span>
+            <h3>Уборка</h3>
+            <p>Работаем строго по регламенту. Ваше имущество застраховано.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">4</span>
+            <h3>Приёмка</h3>
+            <p>Вы проверяете качество. Оплата только после идеального результата.</p>
+          </li>
+        </ol>
+
+        <dl class="stats">
+          <div><dt>9+</dt><dd>лет на рынке</dd></div>
+          <div><dt>1000+</dt><dd>чистых объектов</dd></div>
+          <div><dt>10+</dt><dd>штатных клинеров</dd></div>
+          <div><dt>4.7</dt><dd>рейтинг Яндекс</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===== Отзывы ===== -->
+    <section class="section section--sand" id="reviews">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker"><span aria-hidden="true">✦</span> Репутация на Яндексе</p>
+          <h2>Что о нас <em>говорят</em></h2>
+        </header>
+
+        <div class="reviews">
+          <figure class="review reveal">
+            <div class="review__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <blockquote>❤️❤️❤️❤️❤️</blockquote>
+            <figcaption><span class="review__avatar">ЮК</span><span><strong>Ю. К.</strong><small>Знаток города 3 уровня</small></span></figcaption>
+          </figure>
+
+          <figure class="review reveal">
+            <div class="review__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <blockquote>❤️❤️❤️❤️</blockquote>
+            <figcaption><span class="review__avatar">G</span><span><strong>Gnom</strong><small>Знаток города 2 уровня</small></span></figcaption>
+          </figure>
+
+          <figure class="review reveal">
+            <div class="review__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <blockquote>❤️❤️❤️❤️❤️❤️</blockquote>
+            <figcaption><span class="review__avatar">СМ</span><span><strong>Сергей Малышев</strong><small>Знаток города 6 уровня</small></span></figcaption>
+          </figure>
+        </div>
+
+        <div class="reviews__cta reveal">
+          <a class="btn btn--dark" href="https://yandex.ru/maps/org/in_yan/22352209698">Все отзывы на Яндекс Картах</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker"><span aria-hidden="true">✦</span> Полезно знать</p>
+          <h2>Частые <em>вопросы</em></h2>
+        </header>
+
+        <div class="faq reveal">
+          <details class="faq__item" open>
+            <summary>Нужно ли мне быть дома во время уборки?</summary>
+            <p>Нет, это совершенно не обязательно. Вы можете впустить клинеров, оставить ключи и поехать по своим делам. Мы позвоним за час до окончания работ, чтобы вы успели вернуться и принять результат. Ваше имущество застраховано.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Привозите ли вы свою химию и инвентарь?</summary>
+            <p>Да. Клинеры приезжают со всей профессиональной химией и оборудованием — вам не нужно ничего покупать или готовить.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Как формируется итоговая цена?</summary>
+            <p>Цена зависит от площади, типа уборки и степени загрязнения. Мы фиксируем стоимость до начала работ, чтобы не было сюрпризов при оплате.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Что если после уборки останутся замечания?</summary>
+            <p>Вы принимаете работу и проверяете результат. Если что-то не устроило — сообщите клинерам или менеджеру, и мы бесплатно всё исправим.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Работаете ли вы в выходные?</summary>
+            <p>Да, мы на связи ежедневно с 09:00 до 21:00, включая выходные и праздники. Выезд возможен в день заказа.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Контакты ===== -->
+    <section class="section section--night contacts-section" id="contacts">
+      <div class="container contacts">
+        <div class="contacts__info reveal">
+          <p class="kicker kicker--light"><span aria-hidden="true">✦</span> Ждём вас</p>
+          <h2>Пригласите <em>магию чистоты</em></h2>
+          <p class="contacts__lead">Оставьте заявку — свяжемся, уточним детали и зафиксируем цену на завтра.</p>
+
+          <ul class="contacts__list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <span>г. Аграба,<br>Дворец Султана</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <span>Ежедневно<br>09:00 – 21:00</span>
+            </li>
+          </ul>
+
+          <div class="contacts__links">
+            <a href="https://t.me/in_yan_kliningspb">Telegram</a>
+            <a href="https://yandex.ru/maps/org/in_yan/22352209698">Яндекс Карты</a>
+          </div>
+        </div>
+
+        <form class="request reveal" id="requestForm" novalidate>
+          <h3>Оставить заявку</h3>
+          <p class="request__hint">Оставьте номер — мы свяжемся и зафиксируем цену.</p>
+
+          <label class="field">
+            <span>Имя</span>
+            <input type="text" id="reqName" name="name" placeholder="Как вас зовут?" autocomplete="name">
+            <small class="field__error" id="reqNameError"></small>
+          </label>
+
+          <label class="field">
+            <span>Телефон</span>
+            <input type="tel" id="reqPhone" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel">
+            <small class="field__error" id="reqPhoneError"></small>
+          </label>
+
+          <label class="consent">
+            <input type="checkbox" id="reqConsent">
+            <span>Я согласен с <a href="https://inyan-cleaning.ru/privacy.html">политикой конфиденциальности</a> и даю согласие на обработку персональных данных</span>
+          </label>
+          <small class="field__error" id="reqConsentError"></small>
+
+          <button class="btn btn--gold btn--block" type="submit">Отправить заявку</button>
+          <p class="request__success" id="reqSuccess" role="status" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="#top" aria-label="Инь-Ян — на главную">
+          <span class="brand__mark" aria-hidden="true">ИЯ</span>
+          <span class="brand__text"><strong>Инь-Ян</strong><small>клининг · СПб</small></span>
+        </a>
+        <p>Премиальный сервис клининга, химчистки и дезинфекции в Санкт-Петербурге.</p>
+        <a class="footer__rating" href="https://yandex.ru/maps/org/in_yan/22352209698">★ 4.7 · Отзывы на Яндекс Картах</a>
+      </div>
+
+      <div class="footer__col">
+        <h3>Контакты</h3>
+        <ul>
+          <li><a href="tel:+79821317578">+7 (982) 131-75-78</a></li>
+          <li><a href="https://t.me/in_yan_kliningspb">Telegram</a></li>
+          <li><a href="mailto:stupnikovagulnara14@yandex.ru">stupnikovagulnara14@yandex.ru</a></li>
+          <li>Свеаборгская ул., 21</li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3>Реквизиты</h3>
+        <ul>
+          <li>ИП Ступникова Г. У.</li>
+          <li>ИНН: 420551175360</li>
+          <li>ОГРНИП: 323420500019481</li>
+          <li>Лицензия № Л064-00111</li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3>Документы</h3>
+        <ul>
+          <li><a href="https://inyan-cleaning.ru/privacy.html">Политика конфиденциальности</a></li>
+          <li><a href="https://inyan-cleaning.ru/consent.html">Согласие на обработку данных</a></li>
+          <li><a href="https://inyan-cleaning.ru/offer.html">Публичная оферта</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© 2017–<span id="year">2026</span> Клининг Инь-Ян. Все права защищены.</p>
+      <p>Дизайн-концепция «Дворец ночи» · в стиле восточной сказки</p>
+    </div>
+  </footer>
+
+  <button class="wheel-fab" id="wheelFab" type="button" aria-label="Колесо фортуны" title="Покрути и получи скидку от Джина">🎁</button>
+
+  <div class="wheel-modal" id="wheelModal" hidden>
+    <div class="wheel-modal__overlay" data-close></div>
+    <div class="wheel-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="wheelTitle">
+      <button class="wheel-modal__close" id="wheelClose" type="button" aria-label="Закрыть">×</button>
+      <h3 id="wheelTitle">Покрути и получи скидку от Джина</h3>
+      <div class="wheel-wrap">
+        <div class="wheel__pointer" aria-hidden="true"></div>
+        <div class="wheel" id="wheel">
+          <span class="wheel__seg wheel__seg--gold" style="--rot: 22.5deg">5%</span>
+          <span class="wheel__seg wheel__seg--dark" style="--rot: 67.5deg">10%</span>
+          <span class="wheel__seg wheel__seg--gold" style="--rot: 112.5deg">15%</span>
+          <span class="wheel__seg wheel__seg--dark" style="--rot: 157.5deg">20%</span>
+          <span class="wheel__seg wheel__seg--gold" style="--rot: 202.5deg">25%</span>
+          <span class="wheel__seg wheel__seg--dark" style="--rot: 247.5deg">30%</span>
+          <span class="wheel__seg wheel__seg--gold" style="--rot: 292.5deg">40%</span>
+          <span class="wheel__seg wheel__seg--dark" style="--rot: 337.5deg">50%</span>
+        </div>
+      </div>
+      <button class="btn btn--gold" id="wheelSpin" type="button">Крутить</button>
+      <p class="wheel__result" id="wheelResult" role="status"></p>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
